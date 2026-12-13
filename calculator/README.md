@@ -1,21 +1,19 @@
 Calculator
-A basic calculator built using HTML, CSS and JavaScript as part of my Frontend Development Internship at CodeAlpha.
 
-The project allows users to perform basic mathematical calculations through a simple and interactive interface.
+A simple and responsive calculator built using HTML, CSS, and JavaScript.
 
-Features
-
-Addition, subtraction, multiplication and division
-Clear button to reset the display
-Interactive calculator buttons
-Responsive user interface
+ Features
+- Addition, Subtraction, Multiplication & Division
+- Clear button
+- Simple user-friendly design
 
 Technologies Used
-HTML
-CSS
-JavaScript
-Live Demo
-[View Calculator] ()
+- HTML
+- CSS
+- JavaScript
 
-Source Code
-[View on GitHub] https://github.com/anshumanojha339-cyber/codealpha_taasks/tree/main/calculator
+ Live Demo
+[View Calculator]()
+
+ Internship
+Completed as Task 1 during my Front-End Development Internship at CodeAlpha.
