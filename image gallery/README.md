@@ -13,7 +13,7 @@ Technologies Used
 - JavaScript
 
  Live Demo
-[Click Here to View Image Gallery]()
+[Click Here to View Image Gallery] (https://anshumanojha339-cyber.github.io/codealpha_taasks/image%20gallery/)
 
  Internship
 Completed as Task 2 during my Front-End Development Internship at CodeAlpha.
