@@ -13,7 +13,7 @@ Technologies Used
 - JavaScript
 
  Live Demo
-[View Calculator](https://anshumanojha339-cyber.github.io/codealpha_taasks/)
+[View Calculator] (https://anshumanojha339-cyber.github.io/codealpha_taasks/calculator/)
 
  Internship
 Completed as Task 1 during my Front-End Development Internship at CodeAlpha.
